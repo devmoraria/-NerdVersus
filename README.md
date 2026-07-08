@@ -3,7 +3,6 @@
 Projeto de engenharia e análise de dados end-to-end utilizando **MongoDB**. O objetivo foi transformar uma base bruta e heterogênea de personagens de múltiplos universos em um ecossistema analítico de alta performance, aplicando higienização de dados, modelagem não-relacional e pipelines complexos de agregação.
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat&logo=mongodb&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 
 ---
 
